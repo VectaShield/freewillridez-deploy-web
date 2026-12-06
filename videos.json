@@ -11,7 +11,7 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-06T08:57:46.373Z"
+    "at": "2026-12-06T17:59:20.583Z"
   },
   "videos": [
     {
@@ -23,13 +23,13 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7711820980766739726",
       "date": "2026-11-24",
-      "views": 748,
+      "views": 758,
       "note": "No words left Michigan don’t miss these next year !!! Join ou…"
     },
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7711786540761926925",
       "date": "2026-11-24",
-      "views": 1222,
+      "views": 1246,
       "note": "Freewillridez always on my mind"
     },
     {
@@ -47,7 +47,7 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7704745796700245262",
       "date": "2026-11-05",
-      "views": 2078,
+      "views": 2082,
       "note": "Imagine living in Michigan, and not being a part of this free…"
     },
     {
@@ -59,7 +59,7 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7704394539674455309",
       "date": "2026-11-04",
-      "views": 3239,
+      "views": 3248,
       "note": "Random Tuesday in Michigan 😈"
     },
     {
