@@ -14,18 +14,18 @@
   "store": "https://freewillridez.store",
   "items": [
     {
+      "id": "truly-wanted-hoodie",
+      "title": "Truly Wanted Hoodie",
+      "url": "https://freewillridez.store/products/truly-wanted-hoodie",
+      "image": "merch/truly-wanted-hoodie.webp",
+      "price": "90.00"
+    },
+    {
       "id": "vol-2-till-death-do-us-part-olive-green-release",
       "title": "Vol. 2 — Till Death Do Us Part (Olive Green)",
       "url": "https://freewillridez.store/products/vol-2-till-death-do-us-part-olive-green-release",
       "image": "merch/vol-2-till-death-do-us-part-olive-green-release.webp",
       "price": "90.00"
-    },
-    {
-      "id": "modern-day-superheroes",
-      "title": "Modern Day Superheroes",
-      "url": "https://freewillridez.store/products/modern-day-superheroes",
-      "image": "merch/modern-day-superheroes.webp",
-      "price": "50.00"
     }
   ]
 }
