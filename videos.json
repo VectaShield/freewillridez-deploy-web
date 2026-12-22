@@ -11,13 +11,13 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-21T19:11:47.741Z"
+    "at": "2026-12-22T16:57:18.637Z"
   },
   "videos": [
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": 6594,
+      "views": 6920,
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
@@ -29,13 +29,13 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7711820980766739726",
       "date": "2026-11-24",
-      "views": 1150,
+      "views": 1162,
       "note": "No words left Michigan don’t miss these next year !!! Join ou…"
     },
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7711786540761926925",
       "date": "2026-11-24",
-      "views": 2772,
+      "views": 2885,
       "note": "Freewillridez always on my mind"
     },
     {
@@ -47,13 +47,13 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7704885188924427533",
       "date": "2026-11-06",
-      "views": 1410,
+      "views": 1416,
       "note": "Minds on other things my bad I missed the shift"
     },
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7704745796700245262",
       "date": "2026-11-05",
-      "views": 2201,
+      "views": 2204,
       "note": "Imagine living in Michigan, and not being a part of this free…"
     },
     {
@@ -65,7 +65,7 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7704394539674455309",
       "date": "2026-11-04",
-      "views": 3421,
+      "views": 3422,
       "note": "Random Tuesday in Michigan 😈"
     },
     {
@@ -83,7 +83,7 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7701397888517147917",
       "date": "2026-10-27",
-      "views": 864,
+      "views": 865,
       "note": "Some ones gotta play the role"
     },
     {
@@ -311,7 +311,7 @@
     {
       "url": "https://www.tiktok.com/@freewillridez/video/7681463060522896653",
       "date": "2026-09-03",
-      "views": 4599,
+      "views": 4602,
       "note": "Freewillridez.com is live !!!!If you’re looking for any type…"
     },
     {
